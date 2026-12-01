@@ -35,4 +35,8 @@ homestock/
 - [ ] 4. Front end
 - [ ] 5. Integração
 - [ ] 6. PWA
+<<<<<<< HEAD
 - [ ] 7. Publicação
+=======
+- [ ] 7. Publicação
+>>>>>>> d685ec76f857b9e10440d2246af4eead8f06939b
